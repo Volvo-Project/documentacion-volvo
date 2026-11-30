@@ -15,4 +15,7 @@ Documentación de la tienda de videojuegos **Volvo**: proyecto de DSY1104 Desarr
 
 | Carpeta / archivo | Contenido |
 |---|---|
+| `ERS/ERS_Volvo.docx` | Especificación de Requisitos de Software (IEEE 830), revisión 02. También en PDF |
 | `capturas/swagger/` | Capturas de las peticiones a producto-service desde Swagger, exitosas y fallidas, con su título y nota |
+| `capturas/front/` | Pantallas de volvo-react (escritorio y celular) usadas en el prototipado del ERS |
+| `capturas/diagramas/` | Diagrama de arquitectura y diagrama de casos de uso |
